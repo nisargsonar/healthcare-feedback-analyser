@@ -1,0 +1,81 @@
+topic_id,topic_label,keyword,weight
+0,Wait Times & Scheduling,staff,168.5622353318358
+0,Wait Times & Scheduling,thorough,126.41247732835284
+0,Wait Times & Scheduling,professional,123.97729960073082
+0,Wait Times & Scheduling,excellent,107.21831831184095
+0,Wait Times & Scheduling,treatment,106.72528446996265
+0,Wait Times & Scheduling,good,106.4078087468112
+0,Wait Times & Scheduling,doctor,105.14261406502901
+0,Wait Times & Scheduling,waiting,101.23669716968244
+0,Wait Times & Scheduling,hospital,87.294294937618
+0,Wait Times & Scheduling,level,81.18597256592939
+1,Staff & Nursing Care,experience,369.3879650764968
+1,Staff & Nursing Care,medical,304.56253050350955
+1,Staff & Nursing Care,care,291.57645967719554
+1,Staff & Nursing Care,facility,277.98725848958003
+1,Staff & Nursing Care,department,272.81500376221055
+1,Staff & Nursing Care,wait,247.66692962994094
+1,Staff & Nursing Care,time,209.00116664020123
+1,Staff & Nursing Care,hospital,208.1404997455004
+1,Staff & Nursing Care,staff,206.9605033244798
+1,Staff & Nursing Care,nurses,197.44979348370106
+2,Doctor Communication,stars,141.6512339869031
+2,Doctor Communication,doctor,133.43626703089114
+2,Doctor Communication,medical,132.3161748514118
+2,Doctor Communication,great,126.1635362254356
+2,Doctor Communication,care,106.60868192121823
+2,Doctor Communication,hospital,72.24823411786278
+2,Doctor Communication,visit,71.19619173889258
+2,Doctor Communication,long,71.19568024590438
+2,Doctor Communication,paperwork,70.99171878091073
+2,Doctor Communication,knowledgeable,70.94606216460151
+3,Facility & Cleanliness,medical,290.58486730341986
+3,Facility & Cleanliness,experience,208.29040923546376
+3,Facility & Cleanliness,hospital,166.29891676050983
+3,Facility & Cleanliness,appointment,165.9528479270462
+3,Facility & Cleanliness,doctor,155.76182118959028
+3,Facility & Cleanliness,staff,145.87350334250652
+3,Facility & Cleanliness,care,143.43325597671554
+3,Facility & Cleanliness,good,142.2836744124599
+3,Facility & Cleanliness,overall,135.41583458743855
+3,Facility & Cleanliness,visit,117.08038443968664
+4,Billing & Insurance,experience,97.54190522081032
+4,Billing & Insurance,care,95.28760592826002
+4,Billing & Insurance,hospital,92.67638672446387
+4,Billing & Insurance,team,89.38446490836131
+4,Billing & Insurance,efficient,74.78609006114354
+4,Billing & Insurance,received,74.1331416368608
+4,Billing & Insurance,truly,73.44756613458927
+4,Billing & Insurance,patient,73.440847202577
+4,Billing & Insurance,excellent treatment,73.3343394829495
+4,Billing & Insurance,team truly,73.33404296435465
+5,Treatment Quality,medical,212.94072013526102
+5,Treatment Quality,care,173.3079986417189
+5,Treatment Quality,treatment,137.50305396703166
+5,Treatment Quality,hospital,101.12569843579648
+5,Treatment Quality,communication,91.69202221951696
+5,Treatment Quality,times,91.69033666220385
+5,Treatment Quality,better,91.20305327697703
+5,Treatment Quality,actual,89.7910644714974
+5,Treatment Quality,actual medical,89.79106417885242
+5,Treatment Quality,medical treatment,79.51164982511764
+6,Overall Experience,doctor,164.21970457884197
+6,Overall Experience,experience,134.40615004956007
+6,Overall Experience,felt,93.07727372205466
+6,Overall Experience,long wait,79.94071096813889
+6,Overall Experience,frustrating,79.94070976974201
+6,Overall Experience,wait,79.88076012492911
+6,Overall Experience,long,79.87502609508418
+6,Overall Experience,hospital,69.51535024412563
+6,Overall Experience,medical,62.37972543228176
+6,Overall Experience,consultation,57.375388871213396
+7,Follow-up & Discharge,medical,279.82139268964704
+7,Follow-up & Discharge,care,231.53785206287463
+7,Follow-up & Discharge,hospital,189.37583181891975
+7,Follow-up & Discharge,doctor,168.09739760862988
+7,Follow-up & Discharge,nurses,143.90338360984435
+7,Follow-up & Discharge,experience,116.02967736879584
+7,Follow-up & Discharge,rooms,103.86816274162386
+7,Follow-up & Discharge,food,103.72428099509713
+7,Follow-up & Discharge,staff,97.95146152271725
+7,Follow-up & Discharge,medical care,96.27734903936253
